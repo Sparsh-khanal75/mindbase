@@ -1,0 +1,17 @@
+[auth]
+allowed_redirect_urls = [
+  "http://localhost:3000",
+  "http://localhost:3000/login",
+  "http://localhost:3000/signup",
+  "http://localhost:3000/api/auth/callback",
+  "http://localhost:3000/auth/verify",
+  "http://localhost:3000/reset-password",
+  "http://localhost:3000/dashboard",
+  "https://9x2fsjgp.insforge.site",
+  "https://9x2fsjgp.insforge.site/login",
+  "https://9x2fsjgp.insforge.site/signup",
+  "https://9x2fsjgp.insforge.site/api/auth/callback",
+  "https://9x2fsjgp.insforge.site/auth/verify",
+  "https://9x2fsjgp.insforge.site/reset-password",
+  "https://9x2fsjgp.insforge.site/dashboard"
+]
