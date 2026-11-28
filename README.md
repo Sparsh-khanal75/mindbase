@@ -1,3 +1,24 @@
+# MindBase
+
+A private, AI-powered note vault for engineers. You capture ideas, research, decisions and debugging trails with autosave, tags and image attachments. AI-generated titles and summaries organise the notes, and semantic search finds them by meaning instead of exact keywords. It is built with Next.js, React and Tailwind on an [InsForge](https://insforge.dev) backend (Postgres, auth, storage and an AI gateway). See [`prd.md`](prd.md) for the full product spec.
+
+## Screenshots
+
+![MindBase landing page](docs/screenshots/landing.png)
+
+<p align="center"><img src="docs/screenshots/login.png" alt="MindBase sign-in with email, Google and GitHub" width="520"></p>
+
+## Configuration
+
+Create `.env.local` with your InsForge project settings (never commit it):
+
+```bash
+NEXT_PUBLIC_INSFORGE_URL=https://<your-project>.insforge.app
+NEXT_PUBLIC_INSFORGE_ANON_KEY=<anon key>
+OPENROUTER_API_KEY=<key for AI summaries and embeddings>
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+```
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
